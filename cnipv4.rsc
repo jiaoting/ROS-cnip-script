@@ -5283,6 +5283,7 @@ add address=198.208.63.0/24 list=CNIP
 add address=198.208.67.0/24 list=CNIP
 add address=198.208.112.0/23 list=CNIP
 add address=199.19.20.0/23 list=CNIP
+add address=199.19.22.0/24 list=CNIP
 add address=199.65.192.0/21 list=CNIP
 add address=199.67.64.0/23 list=CNIP
 add address=199.182.239.0/24 list=CNIP
