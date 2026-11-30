@@ -2390,6 +2390,7 @@ add address=2a0a:d685:1e8::/45 list=CNIP
 add address=2a0a:d685:1f0::/45 list=CNIP
 add address=2a0a:d685:1f8::/47 list=CNIP
 add address=2a0a:d685:1fa::/48 list=CNIP
+add address=2a0a:d685:1fd::/48 list=CNIP
 add address=2a0a:d685:1ff::/48 list=CNIP
 add address=2a0a:d685:202::/47 list=CNIP
 add address=2a0a:d685:204::/46 list=CNIP
@@ -2478,7 +2479,7 @@ add address=2a0f:1cc5:10::/46 list=CNIP
 add address=2a0f:1cc5:130::/44 list=CNIP
 add address=2a0f:1cc5:140::/44 list=CNIP
 add address=2a0f:1cc5:170::/44 list=CNIP
-add address=2a0f:1cc5:321::/48 list=CNIP
+add address=2a0f:1cc5:300::/40 list=CNIP
 add address=2a0f:1cc5:601::/48 list=CNIP
 add address=2a0f:1cc5:603::/48 list=CNIP
 add address=2a0f:1cc5:620::/48 list=CNIP
@@ -2487,9 +2488,10 @@ add address=2a0f:1cc5:661::/48 list=CNIP
 add address=2a0f:1cc5:6a0::/48 list=CNIP
 add address=2a0f:1cc5:6c0::/42 list=CNIP
 add address=2a0f:1cc5:d00::/48 list=CNIP
-add address=2a0f:1cc5:f00::/48 list=CNIP
-add address=2a0f:1cc5:f02::/47 list=CNIP
-add address=2a0f:1cc5:f04::/46 list=CNIP
+add address=2a0f:1cc5:f00::/47 list=CNIP
+add address=2a0f:1cc5:f02::/48 list=CNIP
+add address=2a0f:1cc5:f04::/47 list=CNIP
+add address=2a0f:1cc5:f07::/48 list=CNIP
 add address=2a0f:1cc5:f08::/47 list=CNIP
 add address=2a0f:1cc5:f10::/48 list=CNIP
 add address=2a0f:1cc5:f12::/47 list=CNIP
@@ -2558,6 +2560,7 @@ add address=2a0f:6284:4c80::/43 list=CNIP
 add address=2a0f:6284:4ca0::/44 list=CNIP
 add address=2a0f:6284:4cc0::/43 list=CNIP
 add address=2a0f:7304::/30 list=CNIP
+add address=2a0f:85c1:bfe::/48 list=CNIP
 add address=2a0f:9400:6110::/48 list=CNIP
 add address=2a0f:a704::/30 list=CNIP
 add address=2a10:ccc0:cc1::/48 list=CNIP
@@ -2647,6 +2650,7 @@ add address=2a14:7580:fff3::/48 list=CNIP
 add address=2a14:7581:3810::/48 list=CNIP
 add address=2a14:7583:e900::/48 list=CNIP
 add address=2a14:7583:efe7::/48 list=CNIP
+add address=2a14:7583:f411::/48 list=CNIP
 add address=2a14:7583:f4f0::/48 list=CNIP
 add address=2a14:7583:f4f4::/48 list=CNIP
 add address=2a14:7583:f701::/48 list=CNIP
