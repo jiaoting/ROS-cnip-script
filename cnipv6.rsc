@@ -2626,8 +2626,7 @@ add address=2a13:a5c3:f000::/40 list=CNIP
 add address=2a13:a5c3:ff50::/44 list=CNIP
 add address=2a13:a5c5::/48 list=CNIP
 add address=2a13:aac4:f000::/44 list=CNIP
-add address=2a13:b487:1200::/44 list=CNIP
-add address=2a13:b487:1220::/43 list=CNIP
+add address=2a13:b487:1200::/42 list=CNIP
 add address=2a13:e5c0:ee02::/48 list=CNIP
 add address=2a14:5f04::/30 list=CNIP
 add address=2a14:67c1:b500::/40 list=CNIP
