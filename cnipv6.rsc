@@ -1399,6 +1399,7 @@ add address=2404:2280:265::/48 list=CNIP
 add address=2404:2280:266::/47 list=CNIP
 add address=2404:2280:268::/46 list=CNIP
 add address=2404:2280:26c::/48 list=CNIP
+add address=2404:2280:26f::/48 list=CNIP
 add address=2404:2280:270::/44 list=CNIP
 add address=2404:2280:282::/47 list=CNIP
 add address=2404:2280:284::/47 list=CNIP
@@ -1870,6 +1871,7 @@ add address=2406:42c0::/32 list=CNIP
 add address=2406:4340::/32 list=CNIP
 add address=2406:4380::/32 list=CNIP
 add address=2406:43c0::/32 list=CNIP
+add address=2406:4440:f000::/44 list=CNIP
 add address=2406:4480::/32 list=CNIP
 add address=2406:4500::/32 list=CNIP
 add address=2406:4680::/32 list=CNIP
@@ -2454,8 +2456,7 @@ add address=2a0f:1cc5:1c02::/48 list=CNIP
 add address=2a0f:1cc5:1c20::/48 list=CNIP
 add address=2a0f:1cc5:2000::/40 list=CNIP
 add address=2a0f:1cc5:2550::/48 list=CNIP
-add address=2a0f:1cc5:2600::/41 list=CNIP
-add address=2a0f:1cc5:2680::/42 list=CNIP
+add address=2a0f:1cc5:2600::/40 list=CNIP
 add address=2a0f:1cc5:3203::/48 list=CNIP
 add address=2a0f:1cc5:3210::/44 list=CNIP
 add address=2a0f:1cc5:3222::/48 list=CNIP
@@ -2476,6 +2477,7 @@ add address=2a0f:1cc5:5800::/47 list=CNIP
 add address=2a0f:1cc6:b112::/48 list=CNIP
 add address=2a0f:1cc6:b130::/48 list=CNIP
 add address=2a0f:1cc6:b210::/47 list=CNIP
+add address=2a0f:1cc6:b250::/44 list=CNIP
 add address=2a0f:1cc6:b271::/48 list=CNIP
 add address=2a0f:1e02::/31 list=CNIP
 add address=2a0f:1e04::/31 list=CNIP
@@ -2509,7 +2511,6 @@ add address=2a0f:6284:4c80::/43 list=CNIP
 add address=2a0f:6284:4ca0::/44 list=CNIP
 add address=2a0f:6284:4cc0::/43 list=CNIP
 add address=2a0f:7304::/30 list=CNIP
-add address=2a0f:85c1:bfe::/48 list=CNIP
 add address=2a0f:9400:6110::/48 list=CNIP
 add address=2a0f:a704::/30 list=CNIP
 add address=2a10:ccc0:cc1::/48 list=CNIP
@@ -2540,7 +2541,7 @@ add address=2a14:5f04::/30 list=CNIP
 add address=2a14:67c1:b500::/40 list=CNIP
 add address=2a14:67c2:520::/48 list=CNIP
 add address=2a14:67c3:30::/44 list=CNIP
-add address=2a14:67c3:190::/48 list=CNIP
+add address=2a14:67c3:190::/47 list=CNIP
 add address=2a14:67c3:192::/48 list=CNIP
 add address=2a14:67c3:1100::/47 list=CNIP
 add address=2a14:67c3:8800::/44 list=CNIP
@@ -2554,9 +2555,11 @@ add address=2a14:7580:e140::/43 list=CNIP
 add address=2a14:7580:ff64::/48 list=CNIP
 add address=2a14:7580:ffee::/48 list=CNIP
 add address=2a14:7580:fff3::/48 list=CNIP
+add address=2a14:7581:3810::/48 list=CNIP
 add address=2a14:7583:e900::/48 list=CNIP
 add address=2a14:7583:efe7::/48 list=CNIP
 add address=2a14:7583:f411::/48 list=CNIP
+add address=2a14:7583:f4f0::/48 list=CNIP
 add address=2a14:7583:f4f4::/48 list=CNIP
 add address=2a14:7583:f701::/48 list=CNIP
 add address=2a14:7583:f703::/48 list=CNIP
@@ -2569,7 +2572,7 @@ add address=2a14:7583:f764::/48 list=CNIP
 add address=2a14:7586:6100::/48 list=CNIP
 add address=2a14:7586:6103::/48 list=CNIP
 add address=2a14:7586:6104::/48 list=CNIP
-add address=2a14:7586:6106::/48 list=CNIP
+add address=2a14:7586:6106::/47 list=CNIP
 add address=2a14:7586:6108::/48 list=CNIP
 add address=2a14:7586:6110::/48 list=CNIP
 add address=2a14:7586:6113::/48 list=CNIP
