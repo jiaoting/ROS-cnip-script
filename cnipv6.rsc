@@ -836,6 +836,7 @@ add address=2402:8300::/32 list=CNIP
 add address=2402:8380::/32 list=CNIP
 add address=2402:8420::/32 list=CNIP
 add address=2402:85c0::/32 list=CNIP
+add address=2402:8660::/32 list=CNIP
 add address=2402:8800::/32 list=CNIP
 add address=2402:8840::/32 list=CNIP
 add address=2402:8900::/32 list=CNIP
@@ -2324,6 +2325,7 @@ add address=2605:9d80:9042::/48 list=CNIP
 add address=2605:9d80:9071::/48 list=CNIP
 add address=2605:9d80:9092::/48 list=CNIP
 add address=2620:57:4004::/47 list=CNIP
+add address=2804:1e48::/32 list=CNIP
 add address=2a04:3e00::/29 list=CNIP
 add address=2a04:f580:8010::/47 list=CNIP
 add address=2a04:f580:8090::/48 list=CNIP
@@ -2375,7 +2377,6 @@ add address=2a0a:d681:e000::/40 list=CNIP
 add address=2a0a:d682:d000::/36 list=CNIP
 add address=2a0a:d682:f000::/36 list=CNIP
 add address=2a0a:d685:1e0::/48 list=CNIP
-add address=2a0a:d685:1fd::/48 list=CNIP
 add address=2a0a:d685:1ff::/48 list=CNIP
 add address=2a0a:d685:300::/40 list=CNIP
 add address=2a0a:d687:f001::/48 list=CNIP
@@ -2511,6 +2512,7 @@ add address=2a0f:6284:4c80::/43 list=CNIP
 add address=2a0f:6284:4ca0::/44 list=CNIP
 add address=2a0f:6284:4cc0::/43 list=CNIP
 add address=2a0f:7304::/30 list=CNIP
+add address=2a0f:85c1:bfe::/48 list=CNIP
 add address=2a0f:9400:6110::/48 list=CNIP
 add address=2a0f:a704::/30 list=CNIP
 add address=2a10:ccc0:cc1::/48 list=CNIP
@@ -2569,7 +2571,6 @@ add address=2a14:7583:f708::/48 list=CNIP
 add address=2a14:7583:f743::/48 list=CNIP
 add address=2a14:7583:f744::/48 list=CNIP
 add address=2a14:7583:f764::/48 list=CNIP
-add address=2a14:7586:6100::/48 list=CNIP
 add address=2a14:7586:6103::/48 list=CNIP
 add address=2a14:7586:6104::/48 list=CNIP
 add address=2a14:7586:6106::/47 list=CNIP
@@ -2578,6 +2579,8 @@ add address=2a14:7586:6110::/48 list=CNIP
 add address=2a14:7586:6113::/48 list=CNIP
 add address=2a14:7586:6115::/48 list=CNIP
 add address=2a14:7586:6118::/48 list=CNIP
+add address=2a14:7586:6220::/47 list=CNIP
+add address=2a14:7586:6222::/48 list=CNIP
 add address=2c0f:f7a8:8011::/48 list=CNIP
 add address=2c0f:f7a8:8050::/48 list=CNIP
 add address=2c0f:f7a8:805f::/48 list=CNIP
