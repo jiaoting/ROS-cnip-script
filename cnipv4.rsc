@@ -1023,7 +1023,6 @@ add address=49.239.0.0/18 list=CNIP
 add address=49.239.192.0/18 list=CNIP
 add address=49.246.224.0/19 list=CNIP
 add address=50.114.187.0/24 list=CNIP
-add address=50.114.243.0/24 list=CNIP
 add address=52.80.0.0/14 list=CNIP
 add address=52.93.242.120/29 list=CNIP
 add address=52.93.242.128/25 list=CNIP
