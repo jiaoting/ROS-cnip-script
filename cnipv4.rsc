@@ -1339,6 +1339,7 @@ add address=101.254.0.0/16 list=CNIP
 add address=102.141.200.0/24 list=CNIP
 add address=102.216.81.0/24 list=CNIP
 add address=102.216.82.0/24 list=CNIP
+add address=102.220.89.0/24 list=CNIP
 add address=102.220.90.0/24 list=CNIP
 add address=103.1.8.0/22 list=CNIP
 add address=103.1.20.0/22 list=CNIP
