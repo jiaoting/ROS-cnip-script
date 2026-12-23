@@ -4523,6 +4523,7 @@ add address=140.248.33.2/31 list=CNIP
 add address=140.249.0.0/16 list=CNIP
 add address=140.250.0.0/16 list=CNIP
 add address=140.255.0.0/16 list=CNIP
+add address=141.11.210.0/24 list=CNIP
 add address=141.11.219.0/24 list=CNIP
 add address=141.229.14.0/23 list=CNIP
 add address=141.229.20.0/23 list=CNIP
@@ -5074,6 +5075,7 @@ add address=175.185.0.0/16 list=CNIP
 add address=175.186.0.0/15 list=CNIP
 add address=175.188.0.0/14 list=CNIP
 add address=176.126.105.0/24 list=CNIP
+add address=177.177.88.0/24 list=CNIP
 add address=178.219.5.0/24 list=CNIP
 add address=178.248.72.0/24 list=CNIP
 add address=180.76.0.0/14 list=CNIP
