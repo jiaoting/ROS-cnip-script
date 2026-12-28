@@ -695,6 +695,8 @@ add address=43.255.244.0/22 list=CNIP
 add address=44.30.120.0/24 list=CNIP
 add address=44.30.131.0/24 list=CNIP
 add address=44.30.149.0/24 list=CNIP
+add address=44.30.152.0/24 list=CNIP
+add address=44.30.164.0/24 list=CNIP
 add address=44.30.171.0/24 list=CNIP
 add address=44.30.180.0/24 list=CNIP
 add address=44.30.226.0/24 list=CNIP
@@ -4524,7 +4526,6 @@ add address=140.248.33.2/31 list=CNIP
 add address=140.249.0.0/16 list=CNIP
 add address=140.250.0.0/16 list=CNIP
 add address=140.255.0.0/16 list=CNIP
-add address=141.11.210.0/24 list=CNIP
 add address=141.11.219.0/24 list=CNIP
 add address=141.229.14.0/23 list=CNIP
 add address=141.229.20.0/23 list=CNIP
